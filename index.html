@@ -33,7 +33,7 @@
         <p>Submitted to Interspeech 2026</p>
 	</div>
 	<p><b>Abstract:</b> 
-		Low-bitrate single-codebook audio codecs are more adaptable to downstream tasks yet necessitate compression schemes with high information density. To achieve cross-domain high-fidelity modeling at ultra-low bitrates, we analyze and leverage mel-spectrograms as compression features to enhance the information density per token. However, we observe that low-frequency signals exhibit modeling degradation under such compression conditions. Capitalizing on the inherent decoupling characteristics of our spectral representation across frequency bands, we propose the sub-band reconstruction strategy, decoupling high and low-frequency signals and assigning higher reconstruction weights to fine-grained low-frequency components to compensate for information loss in these regions. Comprehensive experiments demonstrate that our proposed UniSRCodec achieves high-quality cross-domain modeling with a bitrate of 0.52 kbps and a token rate of 40. Our demo is available at https://unisrcodec.github.io.
+		Low bitrate single-codebook audio codecs are adaptable to downstream tasks yet require compression schemes with high information density. To achieve cross-domain high-fidelity modeling at ultra-low bitrates, we leverage mel-spectrograms as compression features, improving per-token information density. However, (1) we observe that low-frequency signals exhibit modeling degradation under low-bitrate and full-band modeling conditions, and (2) we argue that acoustically fine-grained low-frequency bands require greater modeling attention. Based on these findings, we propose a sub-band reconstruction strategy that decouples high- and low-frequency signals, assigning higher reconstruction weights to fine-grained low-frequency components to compensate for information loss in these regions. Comprehensive experiments demonstrate our proposed UniSRCodec achieves high-quality cross-domain modeling with a 0.52 kbps bitrate and 40 token rate. Our demo is available at https://unisrcodec.github.io.	
 	</p>
 
 	<p>
@@ -108,7 +108,7 @@
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/speech/UniCodec_6829_68769_000045_000001.wav" autoplay/>Your browser does not support the audio element.</audio></td>
 					</tr>
 					<tr>
-						<td style="vertical-align : middle;text-align: center;"><b>UniSRCodec-B</b></td>
+						<td style="vertical-align : middle;text-align: center;"><b>UniSRCodec</b></td>
 						<td style="vertical-align : middle;text-align: center;">40</td>
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/speech/UniSRCodec-B_260_123440_000010_000004.wav" autoplay/>Your browser does not support the audio element.</audio></td>
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/speech/UniSRCodec-B_237_134500_000036_000002.wav" autoplay/>Your browser does not support the audio element.</audio></td>
@@ -174,7 +174,7 @@
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/music/UniCodec_Moosmusic - Big Dummy Shake_28.wav" autoplay/>Your browser does not support the audio element.</audio></td>
 					</tr>
 					<tr>
-						<td style="vertical-align : middle;text-align: center;"><b>UniSRCodec-B</b></td>
+						<td style="vertical-align : middle;text-align: center;"><b>UniSRCodec</b></td>
 						<td style="vertical-align : middle;text-align: center;">40</td>
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/music/UniSRCodec-B_The Sunshine Garcia Band - For I Am The Moon_30.wav" autoplay/>Your browser does not support the audio element.</audio></td>
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/music/UniSRCodec-B_The Sunshine Garcia Band - For I Am The Moon_34.wav" autoplay/>Your browser does not support the audio element.</audio></td>
@@ -239,7 +239,7 @@
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/audio/UniCodec_CJr8XzTyIr4.wav" autoplay/>Your browser does not support the audio element.</audio></td>
 					</tr>
 					<tr>
-						<td style="vertical-align : middle;text-align: center;"><b>UniSRCodec-B</b></td>
+						<td style="vertical-align : middle;text-align: center;"><b>UniSRCodec</b></td>
 						<td style="vertical-align : middle;text-align: center;">40</td>
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/audio/UniSRCodec-B_0OYlHvyfNk4.wav" autoplay/>Your browser does not support the audio element.</audio></td>
 						<td style="vertical-align : middle;text-align:center;"><audio controls="controls" style="width: 300px;"><source src="audios/audio/UniSRCodec-B__3kxB2-MfWI.wav" autoplay/>Your browser does not support the audio element.</audio></td>
