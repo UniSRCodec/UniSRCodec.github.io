@@ -26,11 +26,11 @@
 
 <div class="container pt-5 mt-5 shadow-lg p-5 mb-5 bg-white rounded">
 	<div class="text-center">
-	<h2>UniSRCodec: Ultra Low-Bitrate, Single-Codebook, and Cross-Domain Audio Codec with Sub-Band Reconstruction</h2>
+	<h2>UniSRCodec: Ultra Low-Bitrate Single-Codebook Audio Codec based on Decoupled Sub-band Reconstruction</h2>
         <p class="fst-italic mb-0">
       <p></p>
         </p>
-        <p>Submitted to Interspeech 2026</p>
+        <p>Anonymous Authors</p>
 	</div>
 	<p><b>Abstract:</b> 
 		Low bitrate single-codebook audio codecs are adaptable to downstream tasks yet require compression schemes with high information density. To achieve cross-domain high-fidelity modeling at ultra-low bitrates, we leverage mel-spectrograms as compression features, improving per-token information density. However, (1) we observe that low-frequency signals exhibit modeling degradation under low-bitrate and full-band modeling conditions, and (2) we argue that acoustically fine-grained low-frequency bands require greater modeling attention. Based on these findings, we propose a sub-band reconstruction strategy that decouples high- and low-frequency signals, assigning higher reconstruction weights to fine-grained low-frequency components to compensate for information loss in these regions. Comprehensive experiments demonstrate our proposed UniSRCodec achieves high-quality cross-domain modeling with a 0.52 kbps bitrate and 40 token rate. Our demo is available at https://unisrcodec.github.io.	
